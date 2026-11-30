@@ -462,14 +462,14 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/cv_cn_2pages.pdf", "_blank");
+          window.open("/assets/pdf/CV-EN.pdf", "_blank");
         },
       },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%73%68%65%6E%79%69%7A%6F%75@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+          window.open("mailto:%73%68%65%6E%79%69%7A%6F%75@%6F%75%74%6C%6F%6F%6B.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-rss',
