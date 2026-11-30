@@ -62,8 +62,8 @@ _2026 – 2031 (expected)_
 
 - School of Artificial Intelligence, EPIC Lab. Advised by [Prof. Linfeng Zhang](https://www.zhanglinfeng.tech).
 
-**Undergraduate | Yingcai Honors College, UESTC**<br>
+**University of Electronic Science and Technology of China | B.Sc. with Honors**<br>
 _2022 – 2026_
 
 - Major: **Mathematics-Physics Fundamental Science (Yingcai Honors
-  Program of UESTC)**, Direction of Artificial Intelligence.
+  Program of UESTC)**, Artificial Intelligence track.
