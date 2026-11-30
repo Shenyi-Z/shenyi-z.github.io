@@ -2,19 +2,18 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Student @<a href='https://soai.sjtu.edu.cn/'>SAI, Shanghai Jiao Tong University</a>
+subtitle: Ph.D. student at <a href='https://soai.sjtu.edu.cn/'>Shanghai Jiao Tong University</a> · Research intern at Tencent Hy
 
 profile:
   align: right
   image: daily-photo3.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Email: shenyizou@gmail.com</p>
+    <p><a href="mailto:shenyizou@outlook.com">shenyizou@outlook.com</a></p>
     <p>Wechat: TBCXzc </p>
-    <p>ICLR,ICCV,CVPR,MM</p>
     <p>Current: Shenzhen,Guangdong</p>
     <p>Hometown: Chengdu,Sichuan</p>
-    <a href='https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=yWm0cJsAAAAJ'> Google Scholar</a>
+    <p><a href="https://scholar.google.com/citations?user=yWm0cJsAAAAJ">Google Scholar</a><br>1,300+ citations (Nov 2026)</p>
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
@@ -39,28 +38,33 @@ I maintain a critical yet open-minded attitude toward academic research and disc
 
 #### **Experience**
 
-**Ph.D. Student | EPIC Lab @ SAI, Shanghai Jiao Tong University**
-_2026 – 2031 (expected)_
+**Top Talent Research Intern, Tencent Project UP | Tencent Hy, Foundation Model Team (T4)**<br>
+_September 2026 – present_
 
-- Focusing on next-generation fundamental generative models.
+- Working with Yonglong Tian on agentic visual coding. Led Code2Video data generation, building a pipeline that turns high-quality videos into coding tasks and generates agent trajectories for training.
+- Built a Code2Video editing harness for first cuts and revisions. Used feedback from Workrally users to refine the model and built training pipelines for esports, football, and film commentary.
 
-**Research Intern (Tencent Project UP) | Foundation Model Team @ Tencent Hunyuan**
-_2025 – Present_
+**Top Talent Research Intern, Tencent Project UP | Tencent Hy, Visual Generation Foundation Model Team**<br>
+_May 2025 – September 2026_
 
-- Focusing on precise and efficient image and video generation.
-- Contributing as a **Core Member** to projects including [**HunyuanVideo 1.5**](https://arxiv.org/abs/2511.18870).
-- Published the paper [**DisCa**](https://arxiv.org/abs/2602.05449) **at CVPR 2026 as the first author**, focusing on improvements to diffusion model distillation schemes and learnable feature caching acceleration strategies.
-- Researching **post-training and representation learning** for foundation vision models.
-- Working on **representation alignment for production-grade video VAEs**.
-- Conducting foundation model research on hyper-computation clusters.
+- Worked with Zhao Zhong on acceleration and pretraining for HunyuanImage 3.0 and [HunyuanVideo 1.5](https://arxiv.org/abs/2511.18870) as a core contributor.
+- Improved MeanFlow distillation and deployed learnable feature caching for few-step video generation. This work led to my first-author [DisCa paper at CVPR 2026](https://arxiv.org/abs/2602.05449).
+- Designed latent-space metrics to predict diffusion sample quality and led representation alignment for next-generation VAEs. Large-scale mixture-of-experts pretraining showed gains in both image and video quality.
 
-**Research Intern | EPIC Lab @ SAI, Shanghai Jiao Tong University**
+**Research Intern | EPIC Lab, Shanghai Jiao Tong University**<br>
 _2024 – 2026_
 
-- Advised by [**Prof. Linfeng Zhang**](https://www.zhanglinfeng.tech), focusing on Efficient AIGC research.
+- Studied efficient generative models with [Prof. Linfeng Zhang](https://www.zhanglinfeng.tech).
 
-**Undergraduate | Yingcai Honors College, UESTC**
+#### **Education**
+
+**Shanghai Jiao Tong University | Ph.D. in Computer Science and Technology**<br>
+_2026 – 2031 (expected)_
+
+- School of Artificial Intelligence, EPIC Lab. Advised by [Prof. Linfeng Zhang](https://www.zhanglinfeng.tech).
+
+**University of Electronic Science and Technology of China | B.Sc. with Honors**<br>
 _2022 – 2026_
 
-- Major: **Mathematics-Physics Fundamental Science (Yingcai Honors
-  Program of UESTC)**, Direction of Artificial Intelligence.
+- Studied mathematics and physics on the artificial intelligence track at [Yingcai Honors College](https://www.yingcai.uestc.edu.cn/).
+- GPA **3.96/4.00**, average **93.35/100**, ranked **3rd** in the honors cohort. Received the Yingcai Innovation Star and multiple Outstanding Student Scholarships.

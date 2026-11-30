@@ -16,6 +16,14 @@
   url: https://iccv.thecvf.com/
   color: "#10B981" # Emerald (典雅翠绿，与天蓝形成视觉领域的双子星)
 
+"ECCV":
+  url: https://eccv.ecva.net/
+  color: "#176B51"
+
+"ICML":
+  url: https://icml.cc/
+  color: "#315D96"
+
 "ICLR":
   url: https://iclr.cc/
   color: "#8B5CF6" # Violet (柔和亮紫，彰显表征学习的深度)

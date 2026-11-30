@@ -7,11 +7,11 @@ first_name: Chang
 middle_name:
 last_name: Zou
 contact_note: >
-  Email: shenyizou[AT]gmail[DOT]com, shenyizou[AT]outlook[DOT]com [Emergency]
+  Email: shenyizou[AT]outlook[DOT]com, shenyizou[AT]gmail[DOT]com
   Wechat: TBCXzc
   Phone: +86 136-0821-1202 [Emergency Only]
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  This website is under construction~
+  Chang Zou’s academic homepage. Research, publications, and experience at Shanghai Jiao Tong University and Tencent Hy.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
