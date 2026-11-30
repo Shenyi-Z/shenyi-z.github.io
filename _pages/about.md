@@ -34,7 +34,8 @@ Hi, I’m **Chang Zou**. I am currently a Ph.D. student at the **School of AI (S
 
 My research centers on **visual content creation**. In 2024–2025, I worked on faster diffusion model inference. My early project [**TaylorSeer**](https://github.com/Shenyi-Z/TaylorSeer) is now part of Hugging Face Diffusers. I then joined Tencent’s HunyuanVideo and HunyuanImage teams to work on foundation models for visual generation. My focus shifted to few-step distillation through projects such as [**DisCa**](https://arxiv.org/abs/2602.05449), and I became a core contributor to [**HunyuanVideo 1.5**](https://arxiv.org/abs/2511.18870). In 2026, I began to see latent representations as fundamental to visual generation. On the HunyuanVideo team, I introduced representation alignment into the training of production-scale video VAEs to further improve the quality of generated videos.
 
-In September 2026, I joined Tencent Hy’s LLM foundation model team, T4. My research there focuses on **agentic visual coding**, an approach to content creation centered on multimodal understanding. I’m primarily responsible for developing **Code2Video** capabilities. I believe general understanding will be at the core of future multimodal content creation.
+In September 2026, I joined Tencent Hy’s LLM foundation model team, T4. My research there focuses on **agentic visual coding** as an approach to content creation centered on multimodal understanding. I’m primarily responsible for developing **Code2Video** capabilities.<br>
+I believe general understanding will be at the core of future multimodal content creation.
 
 I maintain a critical yet open-minded attitude toward academic research and discussions. I am always eager to connect, feel free to reach out! By the way, I am currently **seeking internship opportunities** in related fields and welcome any inquiries.
 
