@@ -13,7 +13,7 @@ profile:
     <p>Wechat: TBCXzc </p>
     <p>Current: Shenzhen,Guangdong</p>
     <p>Hometown: Chengdu,Sichuan</p>
-    <p><a href="https://scholar.google.com/citations?user=yWm0cJsAAAAJ">Google Scholar</a><br>1,300+ citations (Nov 2026)</p>
+    <p><a href="https://scholar.google.com/citations?user=yWm0cJsAAAAJ">Google Scholar</a></p>
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
@@ -41,16 +41,12 @@ I maintain a critical yet open-minded attitude toward academic research and disc
 **Top Talent Research Intern, Tencent Project UP | Tencent Hy, Foundation Model Team, T4**<br>
 _September 2026 – present_
 
-Collaborating with Yonglong Tian on Agentic Visual Coding.
-
 - Led Code2Video data generation. Built a scalable RSI pipeline from scratch to infer well-defined coding tasks from high-quality videos and generate high-quality agent trajectories for each task. Training on these trajectories also improved the model’s artistic range, visual aesthetics, and command of design language.
 - Developed a specialized Code2Video harness for professional editing, from initial cuts to revisions. Partnered with the Workrally product team to refine the model in short cycles using data from real user interactions.
 - Built pipelines to generate diverse training data for code-based video editing primitives.
 
 **Top Talent Research Intern, Tencent Project UP | Tencent Hy, Visual Generation Foundation Model Team**<br>
 _May 2025 – September 2026_
-
-Collaborating with Zhao Zhong on acceleration and pretraining, with a focus on fundamental representations.
 
 - Core contributor to HunyuanImage 3.0, [HunyuanVideo 1.5](https://arxiv.org/abs/2511.18870), and next-generation models under development.
 - Improved MeanFlow distillation and added learned feature caching for industry-leading few-step inference speed. Deployed both in HunyuanVideo 1.5 and other foundation models ([DisCa, first-author paper at CVPR 2026](https://arxiv.org/abs/2602.05449)).
