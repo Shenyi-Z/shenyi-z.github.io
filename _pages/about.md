@@ -38,7 +38,7 @@ I maintain a critical yet open-minded attitude toward academic research and disc
 
 #### **Experience**
 
-**Top Talent Research Intern, Tencent Project UP | Tencent Hy, Foundation Model Team (T4)**<br>
+**Top Talent Research Intern, Tencent Project UP | Tencent Hy, Foundation Model Team, T4**<br>
 _September 2026 – present_
 
 Collaborating with Yonglong Tian on Agentic Visual Coding.
@@ -50,7 +50,7 @@ Collaborating with Yonglong Tian on Agentic Visual Coding.
 **Top Talent Research Intern, Tencent Project UP | Tencent Hy, Visual Generation Foundation Model Team**<br>
 _May 2025 – September 2026_
 
-Worked with Zhao Zhong on acceleration and pretraining in the HunyuanVideo and HunyuanImage teams, with a focus on fundamental representations.
+Collaborating with Zhao Zhong on acceleration and pretraining, with a focus on fundamental representations.
 
 - Core contributor to HunyuanImage 3.0, [HunyuanVideo 1.5](https://arxiv.org/abs/2511.18870), and next-generation models under development.
 - Improved MeanFlow distillation and added learned feature caching for industry-leading few-step inference speed. Deployed both in HunyuanVideo 1.5 and other foundation models ([DisCa, first-author paper at CVPR 2026](https://arxiv.org/abs/2602.05449)).
