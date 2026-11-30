@@ -41,15 +41,20 @@ I maintain a critical yet open-minded attitude toward academic research and disc
 **Top Talent Research Intern, Tencent Project UP | Tencent Hy, Foundation Model Team (T4)**<br>
 _September 2026 – present_
 
-- Working with Yonglong Tian on agentic visual coding. Led Code2Video data generation, building a pipeline that turns high-quality videos into coding tasks and generates agent trajectories for training.
-- Built a Code2Video editing harness for first cuts and revisions. Used feedback from Workrally users to refine the model and built training pipelines for esports, football, and film commentary.
+Collaborating with Yonglong Tian on Agentic Visual Coding.
+
+- Led Code2Video data generation. Built a scalable RSI pipeline from scratch to infer well-defined coding tasks from high-quality videos and generate high-quality agent trajectories for each task. Training on these trajectories also improved the model’s artistic range, visual aesthetics, and command of design language.
+- Developed a specialized Code2Video harness for professional editing, from initial cuts to revisions. Partnered with the Workrally product team to refine the model in short cycles using data from real user interactions.
+- Built pipelines to generate diverse training data for code-based video editing primitives.
 
 **Top Talent Research Intern, Tencent Project UP | Tencent Hy, Visual Generation Foundation Model Team**<br>
 _May 2025 – September 2026_
 
-- Worked with Zhao Zhong on acceleration and pretraining for HunyuanImage 3.0 and [HunyuanVideo 1.5](https://arxiv.org/abs/2511.18870) as a core contributor.
-- Improved MeanFlow distillation and deployed learnable feature caching for few-step video generation. This work led to my first-author [DisCa paper at CVPR 2026](https://arxiv.org/abs/2602.05449).
-- Designed latent-space metrics to predict diffusion sample quality and led representation alignment for next-generation VAEs. Large-scale mixture-of-experts pretraining showed gains in both image and video quality.
+Worked with Zhao Zhong on acceleration and pretraining in the HunyuanVideo and HunyuanImage teams, with a focus on fundamental representations.
+
+- Core contributor to HunyuanImage 3.0, [HunyuanVideo 1.5](https://arxiv.org/abs/2511.18870), and next-generation models under development.
+- Improved MeanFlow distillation and added learned feature caching for industry-leading few-step inference speed. Deployed both in HunyuanVideo 1.5 and other foundation models ([DisCa, first-author paper at CVPR 2026](https://arxiv.org/abs/2602.05449)).
+- Designed latent-space metrics to predict diffusion sample quality and led representation alignment for next-generation VAEs. Large-scale MoE pretraining showed substantial gains in both image and video quality.
 
 **Research Intern | EPIC Lab, Shanghai Jiao Tong University**<br>
 _2024 – 2026_
@@ -63,8 +68,8 @@ _2026 – 2031 (expected)_
 
 - School of Artificial Intelligence, EPIC Lab. Advised by [Prof. Linfeng Zhang](https://www.zhanglinfeng.tech).
 
-**University of Electronic Science and Technology of China | B.Sc. with Honors**<br>
+**Undergraduate | Yingcai Honors College, UESTC**<br>
 _2022 – 2026_
 
-- Studied mathematics and physics on the artificial intelligence track at [Yingcai Honors College](https://www.yingcai.uestc.edu.cn/).
-- GPA **3.96/4.00**, average **93.35/100**, ranked **3rd** in the honors cohort. Received the Yingcai Innovation Star and multiple Outstanding Student Scholarships.
+- Major: **Mathematics-Physics Fundamental Science (Yingcai Honors
+  Program of UESTC)**, Direction of Artificial Intelligence.
