@@ -62,7 +62,7 @@ Here we will give you some tips on how to customize the website. One important t
     - [How it works](#how-it-works)
     - [Configuration](#configuration-1)
     - [Disable related posts for a specific post](#disable-related-posts-for-a-specific-post)
-    - [Additional configuration in _config.yml](#additional-configuration-in-_configyml)
+    - [Site-wide related post settings](#site-wide-related-post-settings)
   - [Managing publication display](#managing-publication-display)
   - [Adding a Google Calendar](#adding-a-google-calendar)
     - [Basic usage](#basic-usage)
@@ -967,9 +967,11 @@ related_posts: false
 ---
 ```
 
-### Additional configuration in \_config.yml
+<a id="additional-configuration-in-_configyml"></a>
 
-You can also customize related posts behavior with these settings:
+### Site-wide related post settings
+
+You can also customize related posts behavior in `_config.yml` with these settings:
 
 ```yaml
 related_blog_posts:
